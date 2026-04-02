@@ -5,14 +5,14 @@ from pyrogram import filters
 
 load_dotenv()
 
-API_ID = int(os.getenv("API_ID"))
-API_HASH = os.getenv("API_HASH")
-BOT_TOKEN = os.getenv("BOT_TOKEN")
-OWNER_ID = int(os.getenv("OWNER_ID", None))
-OWNER_USERNAME = os.getenv("OWNER_USERNAME", "WTF_WhyMeeh")
-BOT_USERNAME = os.getenv("BOT_USERNAME", "ShrutixMusicBot")
+API_ID = int(os.getenv("38066116"))
+API_HASH = os.getenv("d4641b66df4d49301103aa166bbd5de7")
+BOT_TOKEN = os.getenv("8461344805:AAFFKlOYqjpYhak_CQ3_NgdobOHdkR9qZ7Q")
+OWNER_ID = int(os.getenv("8361421515")
+OWNER_USERNAME = os.getenv("OWNER_USERNAME", "Someattachments")
+BOT_USERNAME = os.getenv("BOT_USERNAME", "ROXX_MUSIC_BOT")
 
-MONGO_DB_URI = os.getenv("MONGO_DB_URI", None)
+MONGO_DB_URI = os.getenv("mongodb+srv://ADIAZAZ67889:ADIAZAZ67889@cluster0.rr1kvuw.mongodb.net/?appName=Cluster0")
 LOG_GROUP_ID = int(os.getenv("LOG_GROUP_ID", None))
 HEROKU_APP_NAME = os.getenv("HEROKU_APP_NAME")
 HEROKU_API_KEY = os.getenv("HEROKU_API_KEY")
@@ -38,7 +38,7 @@ TG_VIDEO_FILESIZE_LIMIT = int(os.getenv("TG_VIDEO_FILESIZE_LIMIT", 2145386496))
 SPOTIFY_CLIENT_ID = os.getenv("SPOTIFY_CLIENT_ID", None)
 SPOTIFY_CLIENT_SECRET = os.getenv("SPOTIFY_CLIENT_SECRET", None)
 
-STRING1 = os.getenv("STRING_SESSION", None)
+STRING1 = os.getenv("BQFwyZ4AkoxZshEZ-Zvgj7kxOSjRV_GlY-mbcB8UA4cddXF3ya-o-WKV9ewlP6vkyeWmYzomabWYx80qLXkm5dSo7rXdb8y0QOycjgKIMlJIgNm3ryTm9j6AQE3Ew8D9deaXhCrqSGBEdXsF9qxEF3L0d2T28ne5ZD38nSRIUzBGgJfgnrM_6ohajp92mSPJLhrcBCzf_OMwsCmajSB_W4Y6H0xOJekpO6EXgpJMhaM9K7yvcSY1MOZMCmv_mzgsxBQvhAwdPW37t30e3HFt2tYkdBYt2aIA9DcpY14zCTwwh1i11TCkdlfLdBpX8X9VcDEt8gwL4YJEU_9Wyygd9DT4ACsLHwAAAAHvISSZAA")
 STRING2 = os.getenv("STRING_SESSION2", None)
 STRING3 = os.getenv("STRING_SESSION3", None)
 STRING4 = os.getenv("STRING_SESSION4", None)
@@ -46,18 +46,18 @@ STRING5 = os.getenv("STRING_SESSION5", None)
 
 AUTO_LEAVING_ASSISTANT = bool(os.getenv("AUTO_LEAVING_ASSISTANT", False))
 
-START_IMG_URL = os.getenv("START_IMG_URL", "https://files.catbox.moe/7q8bfg.jpg")
-PING_IMG_URL = "https://files.catbox.moe/eehxb4.jpg"
-PLAYLIST_IMG_URL = "https://files.catbox.moe/eehxb4.jpg"
-STATS_IMG_URL = "https://files.catbox.moe/eehxb4.jpg"
-TELEGRAM_AUDIO_URL = "https://files.catbox.moe/eehxb4.jpg"
-TELEGRAM_VIDEO_URL = "https://files.catbox.moe/eehxb4.jpg"
-STREAM_IMG_URL = "https://files.catbox.moe/eehxb4.jpg"
-SOUNCLOUD_IMG_URL = "https://files.catbox.moe/eehxb4.jpg"
-YOUTUBE_IMG_URL = "https://files.catbox.moe/eehxb4.jpg"
-SPOTIFY_ARTIST_IMG_URL = "https://files.catbox.moe/eehxb4.jpg"
-SPOTIFY_ALBUM_IMG_URL = "https://files.catbox.moe/eehxb4.jpg"
-SPOTIFY_PLAYLIST_IMG_URL = "https://files.catbox.moe/eehxb4.jpg"
+START_IMG_URL = os.getenv("START_IMG_URL", "https://files.catbox.moe/0hww77.jpg")
+PING_IMG_URL = "https://files.catbox.moe/fwd0qc.jpg"
+PLAYLIST_IMG_URL = "https://files.catbox.moe/fwd0qc.jpg"
+STATS_IMG_URL = "https://files.catbox.moe/fwd0qc.jpg"
+TELEGRAM_AUDIO_URL = "https://files.catbox.moe/fwd0qc.jpg"
+TELEGRAM_VIDEO_URL = "https://files.catbox.moe/fwd0qc.jpg"
+STREAM_IMG_URL = "https://files.catbox.moe/fwd0qc.jpg"
+SOUNCLOUD_IMG_URL = "https://files.catbox.moe/fwd0qc.jpg"
+YOUTUBE_IMG_URL = "https://files.catbox.moe/fwd0qc.jpg"
+SPOTIFY_ARTIST_IMG_URL = "https://files.catbox.moe/fwd0qc.jpg"
+SPOTIFY_ALBUM_IMG_URL = "https://files.catbox.moe/fwd0qc.jpg"
+SPOTIFY_PLAYLIST_IMG_URL = "https://files.catbox.moe/fwd0qc.jpg"
 
 BANNED_USERS = filters.user()
 adminlist = {}
